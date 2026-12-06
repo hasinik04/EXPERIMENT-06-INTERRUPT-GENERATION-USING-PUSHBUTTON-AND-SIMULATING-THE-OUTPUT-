@@ -90,12 +90,50 @@ https://engineeringxpert.com/wp-content/uploads/2022/04/26.png
 
 ## STM 32 CUBE PROGRAM :
 
+ ******************************************************************************
+  * @file           : main.c
+  * @brief          : Main program body
+  ******************************************************************************
+  * @attention
+  *
+  * Copyright (c) 2026 STMicroelectronics.
+  * All rights reserved.
+  *
+  * This software is licensed under terms that can be found in the LICENSE file
+  * in the root directory of this software component.
+  * If no LICENSE file comes with this software, it is provided AS-IS.
+  *
+  ******************************************************************************
+  */
+/* USER CODE END Header */
+/* Includes ------------------------------------------------------------------*/
+#include "main.h"
 
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
 
-## Output screen shots of proteus  :
- 
+/* USER CODE END Includes */
+
+/* Private typedef -----------------------------------------------------------*/
+/* USER CODE BEGIN PTD */
+
+/* USER CODE END PTD */
+
+/* Private define ------------------------------------------------------------*/
+/* USER CODE BEGIN PD */
+/* USER CODE END PD */
+
+}
+
+# Output screen shots of proteus  :
+<img width="1277" height="770" alt="image" src="https://github.com/user-attachments/assets/b4792877-4bd2-4930-8f62-573825962971" />
+
+ <img width="1895" height="967" alt="Screenshot 2026-11-30 120201" src="https://github.com/user-attachments/assets/52431cd0-e279-4c67-a851-d537fb566d86" />
+
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
+ 
+ <img width="790" height="598" alt="image" src="https://github.com/user-attachments/assets/130a3dd5-06f2-4205-84f1-dfad5754b8e2" />
  
  
 ## Result :
